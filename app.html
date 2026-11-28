@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1" name="viewport"/>
+    <meta content="#121417" name="theme-color"/>
+    <meta content="Meet Ben Edwards, a software engineer who enjoys building useful tools and platforms, from research to government technology." name="description"/>
+    <title>Ben Edwards | Engineer and builder</title>
+    <link as="font" crossorigin="" href="assets/fonts/Inter-Latin.woff2" rel="preload" type="font/woff2"/>
+    <link href="assets/favicon.ico" rel="icon"/>
+    <!-- Restore the saved palette before the stylesheet is painted. -->
+    <script src="theme.js"></script>
+    <link href="styles.css" rel="stylesheet"/>
+    <!-- Deferred component scripts register handlers without blocking the first render. -->
+    <script defer="" src="config.js"></script>
+    <script defer="" src="app.js"></script>
+    <script defer="" src="components/header/header.js"></script>
+    <script defer="" src="components/about/about.js"></script>
+    <script defer="" src="components/work/work.js"></script>
+    <script defer="" src="components/projects/projects.js"></script>
+    <script defer="" src="components/contact/contact.js"></script>
+    <script defer="" src="components/footer/footer.js"></script>
+    <script defer="" src="components/about/models.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#about">Skip to content</a>
+    <!-- component:header -->
+    <main>
+      <!-- The assembler replaces these markers with each section's static HTML. -->
+      <!-- component:about -->
+      <!-- component:work -->
+      <!-- component:projects -->
+      <!-- component:contact -->
+    </main>
+    <!-- component:footer -->
+  </body>
+</html>

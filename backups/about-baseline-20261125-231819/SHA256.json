@@ -1,0 +1,15 @@
+{
+  "index.html": "b862012cfa9e649226c6b39faa1ee8d53b41fd87f2e22677014c8baa25cf5137",
+  "styles.css": "993e656b66f5cfbc8e91008388590e2326e2640d2e08aeca91dc2cc7ebe72071",
+  "scripts/prepare-models.mjs": "dd9389b97708317b9e7a5fb576cf32ac2818ed51b737ed5f12be5533ab3dec44",
+  "scripts/models.js": "5e09d08e5aacd8c22c133151d88ec7e73252a90edc85f3b4ca0f99830da586ec",
+  "scripts/main.js": "512228c056d65248e1a9bfba3e825015d48eb8e2051812660c786fd8e911179e",
+  "assets/helmet-wireframe.svg": "0600acffec3323e8618e26addc265df48e7516987b73dfd1ad6ed188a0b80111",
+  "assets/globe-wireframe.svg": "127479af7dfdb8600ed5eb92b46681129b2cb4acaffee18470db3e62a73a49c4",
+  "assets/models/code.js": "a2d87e73eb3a84d0388a7cb9e3abb08ba602cb4a61e33f84d61a3f4c819368f0",
+  "assets/models/globe.js": "4dff2a75ad2759b3c71289ab3f1db4cc8372474c84ee7a4166f14d8ca68d8087",
+  "assets/models/helmet.js": "803fc081077ad933984af6c0290bb5910f141b9df92a6c78f508ea53437644c2",
+  "assets/models/old-well.js": "4bc9116e0fe6b670a20558ade28c3311f9129d28f54d1d8512411338e203bdca",
+  "assets/fonts/Inter-LICENSE.txt": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+  "assets/fonts/Inter-Latin.woff2": "3e083dfed893f8c175463a14f05c4f27b0277b056158370040f87e8e7d3de321"
+}
