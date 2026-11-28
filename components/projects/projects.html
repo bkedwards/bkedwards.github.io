@@ -1,0 +1,132 @@
+<section aria-labelledby="projects-title" class="portfolio-section projects-section" id="projects">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow">Projects</p>
+      <h2 id="projects-title">A few things I’ve made.<br/><span>And what I learned.</span></h2>
+    </div>
+    <p>Here are a few things I’ve worked on, from mixed reality and graphics to tools for learning.</p>
+  </div>
+  <!-- Filters need JavaScript, so they remain hidden if scripts fail to load. -->
+  <div class="project-toolbar js-only" hidden="">
+    <div aria-label="Filter projects" class="project-filters" role="group">
+      <button aria-pressed="true" data-filter="all" class="sweep-button" type="button">All projects</button>
+      <button aria-pressed="false" data-filter="ai" class="sweep-button" type="button">AI &amp; data</button>
+      <button aria-pressed="false" data-filter="immersive" class="sweep-button" type="button">Immersive &amp; 3D</button>
+      <button aria-pressed="false" data-filter="web" class="sweep-button" type="button">Web platforms</button>
+    </div>
+    <p aria-live="polite" id="project-count">6 projects</p>
+  </div>
+  <!-- data-category values are matched by the filter buttons above. -->
+  <div class="projects-grid">
+    <article class="project-card" data-category="web">
+      <div class="project-image">
+        <img alt="Original Portfolio Website project preview" decoding="async" height="700" loading="lazy" src="assets/projects/portfolio.webp" width="1100"/>
+      </div>
+      <div class="project-body">
+        <p class="project-category">Web platforms</p>
+        <h3>Original Portfolio Website</h3>
+        <p class="project-description" id="project-description-0">Made the first version of my portfolio in Angular, with Three.js models and lazy loading. It became the starting point for this lighter HTML, CSS, and JavaScript version.</p>
+        <button class="read-more" type="button" aria-expanded="false" aria-controls="project-description-0" hidden>Read more</button>
+        <ul aria-label="Technologies" class="skill-tags">
+          <li>Angular</li>
+          <li>HTML</li>
+          <li>CSS</li>
+        </ul>
+        <div class="project-actions">
+          <a class="project-link sweep-button" href="https://github.com/bkedwards/bkedwards.github.io" rel="noopener noreferrer" target="_blank">View project <span class="visually-hidden">(opens in a new tab)</span></a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" data-category="immersive">
+      <div class="project-image">
+        <img alt="Mixed Reality Simulations of Internal Detonation project preview" decoding="async" height="700" loading="lazy" src="assets/projects/detonation.webp" width="1100"/>
+      </div>
+      <div class="project-body">
+        <p class="project-category">Immersive computing</p>
+        <h3>Mixed Reality Simulations of Internal Detonation</h3>
+        <p class="project-description" id="project-description-1">Built a mixed reality app in Unreal Engine and C++ for HoloLens 2. It lets people explore simulated internal detonations in 3D.</p>
+        <button class="read-more" type="button" aria-expanded="false" aria-controls="project-description-1" hidden>Read more</button>
+        <ul aria-label="Technologies" class="skill-tags">
+          <li>Unreal Engine</li>
+          <li>C++</li>
+        </ul>
+        <div class="project-actions">
+          <a class="project-link sweep-button" href="https://docs.google.com/presentation/d/1HnIzL86wSxwg6z3ommjDDJ8uL28oPE1M/edit?usp=sharing&amp;ouid=117641056441104918980&amp;rtpof=true&amp;sd=true" rel="noopener noreferrer" target="_blank">View project <span class="visually-hidden">(opens in a new tab)</span></a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" data-category="ai">
+      <div class="project-image">
+        <img alt="ASL Detection Model project preview" decoding="async" height="700" loading="lazy" src="assets/projects/asl.webp" width="1100"/>
+      </div>
+      <div class="project-body">
+        <p class="project-category">Machine learning</p>
+        <h3>ASL Detection Model</h3>
+        <p class="project-description" id="project-description-2">Made a real-time model that recognizes letters in the ASL alphabet. I used OpenCV and MediaPipe to process hand data, then trained a Random Forest classifier. It reached 99.2% accuracy on the test set.</p>
+        <button class="read-more" type="button" aria-expanded="false" aria-controls="project-description-2" hidden>Read more</button>
+        <ul aria-label="Technologies" class="skill-tags">
+          <li>Python</li>
+          <li>OpenCV</li>
+        </ul>
+        <div class="project-actions">
+          <a class="project-link sweep-button" href="https://github.com/bkedwards/asl_detector" rel="noopener noreferrer" target="_blank">View project <span class="visually-hidden">(opens in a new tab)</span></a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" data-category="ai">
+      <div class="project-image">
+        <img alt="UNC Landmark Classifier project preview" decoding="async" height="700" loading="lazy" src="assets/projects/old-well.webp" width="1100"/>
+      </div>
+      <div class="project-body">
+        <p class="project-category">Machine learning</p>
+        <h3>UNC Landmark Classifier</h3>
+        <p class="project-description" id="project-description-3">Trained a 12-layer convolutional neural network to identify five well-known UNC landmarks. It reached 85% accuracy on the test set.</p>
+        <button class="read-more" type="button" aria-expanded="false" aria-controls="project-description-3" hidden>Read more</button>
+        <ul aria-label="Technologies" class="skill-tags">
+          <li>Python</li>
+          <li>TensorFlow</li>
+        </ul>
+        <div class="project-actions">
+          <a class="project-link sweep-button" href="https://github.com/bkedwards/unc_landmark_classifier" rel="noopener noreferrer" target="_blank">View project <span class="visually-hidden">(opens in a new tab)</span></a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" data-category="immersive">
+      <div class="project-image">
+        <img alt="Hierarchical Splat Renderer project preview" decoding="async" height="700" loading="lazy" src="assets/projects/gaussians.webp" width="1100"/>
+      </div>
+      <div class="project-body">
+        <p class="project-category">Real-time graphics</p>
+        <h3>Hierarchical Splat Renderer</h3>
+        <p class="project-description" id="project-description-4">Built a Unity package for real-time hierarchical 3D Gaussian rendering. It combines Aras-P’s Unity 3DGS package with the selection-cut method from Kerbl and colleagues’ 2024 paper.</p>
+        <button class="read-more" type="button" aria-expanded="false" aria-controls="project-description-4" hidden>Read more</button>
+        <ul aria-label="Technologies" class="skill-tags">
+          <li>Unity</li>
+          <li>C#</li>
+          <li>CUDA</li>
+        </ul>
+        <div class="project-actions">
+          <a class="project-link sweep-button" href="https://github.com/bkedwards/hierarchical-splats-unity" rel="noopener noreferrer" target="_blank">View project <span class="visually-hidden">(opens in a new tab)</span></a>
+        </div>
+      </div>
+    </article>
+    <article class="project-card" data-category="web ai">
+      <div class="project-image">
+        <img alt="Study Buddy AI project preview" decoding="async" height="700" loading="lazy" src="assets/projects/studybuddy.webp" width="1100"/>
+      </div>
+      <div class="project-body">
+        <p class="project-category">AI / Web platforms</p>
+        <h3>Study Buddy AI</h3>
+        <p class="project-description" id="project-description-5">Built a GPT-4 Study Buddy for the UNC CSXL site. It reads a student’s notes, makes practice quizzes, and gives feedback and quiz stats.</p>
+        <button class="read-more" type="button" aria-expanded="false" aria-controls="project-description-5" hidden>Read more</button>
+        <ul aria-label="Technologies" class="skill-tags">
+          <li>Angular</li>
+          <li>PostgreSQL</li>
+        </ul>
+        <div class="project-actions">
+          <a class="project-link sweep-button" href="https://github.com/unc-csxl/csxl.unc.edu" rel="noopener noreferrer" target="_blank">View project <span class="visually-hidden">(opens in a new tab)</span></a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>

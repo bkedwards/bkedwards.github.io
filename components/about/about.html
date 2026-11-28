@@ -1,0 +1,71 @@
+<section aria-labelledby="intro-title" class="about-section" id="about">
+  <!-- Intro copy and the selected biography panel share the same tab controls. -->
+  <div class="about-copy">
+    <p class="eyebrow">A little about me</p>
+    <h1 id="intro-title">Hello!<br/><span class="intro-prefix">I'm</span> <span class="intro-wordmark">ben<span class="wordmark-dot">.</span></span></h1>
+    <!-- JavaScript reveals one panel at a time; the first stays available by default. -->
+    <div class="tab-panels">
+      <div aria-labelledby="tab-introduction" id="panel-introduction" role="tabpanel" tabindex="0">
+        <p>I like building software that makes hard work easier and gives people better tools. I’m interested in useful platforms for business and government, and in the systems behind space, edge computing, and cloud services.</p>
+      </div>
+      <div aria-labelledby="tab-about" hidden="" id="panel-about" role="tabpanel" tabindex="0">
+        <p>I studied computer science and math at UNC Chapel Hill. I like figuring out how technology can help with problems that used to be hard to solve.</p>
+      </div>
+      <div aria-labelledby="tab-passions" hidden="" id="panel-passions" role="tabpanel" tabindex="0">
+        <p>I get curious about how big systems fit together. Right now, that means space, edge computing, cloud infrastructure, and how they connect.</p>
+      </div>
+      <div aria-labelledby="tab-hobbies" hidden="" id="panel-hobbies" role="tabpanel" tabindex="0">
+        <p>When I’m away from my computer, I’m usually reading, spending time with friends and family, or following the Carolina Hurricanes. I played for UNC Ice Hockey from 2022 to 2025. I was Fundraising Chair from 2023 to 2024 and President of Operations from 2024 to 2025.</p>
+      </div>
+    </div>
+    <p class="tab-label" id="tab-label">A little more about me:</p>
+    <div aria-labelledby="tab-label" class="tabs" role="tablist">
+      <button aria-controls="panel-introduction" aria-selected="true" id="tab-introduction" role="tab" tabindex="0">Introduction</button>
+      <button aria-controls="panel-about" aria-selected="false" id="tab-about" role="tab" tabindex="-1">About</button>
+      <button aria-controls="panel-passions" aria-selected="false" id="tab-passions" role="tab" tabindex="-1">Passions</button>
+      <button aria-controls="panel-hobbies" aria-selected="false" id="tab-hobbies" role="tab" tabindex="-1">Hobbies</button>
+    </div>
+  </div>
+  <!-- The fallback image is visible until the lightweight WebGL renderer is ready. -->
+  <figure class="hockey-figure">
+    <div class="model-display">
+      <div class="figure-heading">
+        <span id="figure-topic">01 / Introduction</span>
+        <span>The bigger picture</span>
+      </div>
+      <div aria-busy="true" class="helmet-stage">
+        <img alt="White wireframe illustration of a globe" class="model-fallback" height="680" src="assets/models/globe-fallback.svg" width="700"/>
+        <canvas aria-label="A rotating particle globe" id="model-canvas" role="img">
+
+        </canvas>
+        <span id="model-status" role="status">Preparing particles…</span>
+      </div>
+    </div>
+    <figcaption>
+      <span id="figure-caption">I like seeing how things fit together.</span>
+      <span class="figure-index">[ 01 of 04 ]</span>
+    </figcaption>
+  </figure>
+</section>
+<!-- Short career summary that complements the expandable entries below. -->
+<section aria-labelledby="experience-title" class="experience" id="career-summary">
+  <div class="experience-intro">
+    <p class="eyebrow">Professional experience</p>
+    <h2 id="experience-title">Engineering in practice.</h2>
+  </div>
+  <article>
+    <p class="date">June 2026 to present</p>
+    <h3>Palantir Technologies</h3>
+    <p>Forward Deployed Engineer</p>
+  </article>
+  <article>
+    <p class="date">June to August 2025</p>
+    <h3>Deutsche Bank</h3>
+    <p>Technology &amp; Data Intern</p>
+  </article>
+  <article>
+    <p class="date">May to August 2024</p>
+    <h3>Corvid Technologies</h3>
+    <p>Extended Reality Intern</p>
+  </article>
+</section>

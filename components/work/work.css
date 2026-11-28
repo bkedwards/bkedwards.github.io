@@ -1,0 +1,64 @@
+/* Role drawers and a square map share the About section's desktop proportions. */
+.work-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 5%; align-items: start; }
+/* Prevent open panels from stretching the closed entries beside them. */
+.experience-drawers { display: grid; align-content: start; align-items: start; grid-auto-rows: max-content; gap: 10px; }
+.experience-drawer { align-self: start; interpolate-size: allow-keywords; border: var(--border-subtle); border-radius: var(--radius-control); overflow: hidden; background: var(--bg); }
+.experience-drawer[open] { border-color: var(--color-timeline); }
+.work-choice { display: flex; align-items: center; gap: 14px; padding: 20px; cursor: pointer; list-style: none; }
+.work-choice::-webkit-details-marker { display: none; }
+.work-choice:hover { background: var(--color-surface); }
+.work-choice:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+.work-choice img { flex-shrink: 0; object-fit: contain; border-radius: var(--radius-small); padding: 3px; background: var(--color-logo-surface); }
+.work-choice-text { flex: 1; min-width: 0; }
+.company-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: 5px 12px; }
+.company-line strong { font-size: 15px; font-weight: 550; }
+.company-location { color: var(--muted); font-size: 12px; }
+.work-choice small { display: block; margin-top: 7px; color: var(--muted); font-size: 13px; line-height: 1.5; }
+.drawer-indicator { color: var(--accent); font-size: 22px; transition: transform 380ms ease; }
+.experience-drawer[open] .drawer-indicator { transform: rotate(45deg); }
+/* work.js animates height, opacity, and vertical padding together on drawer changes. */
+.work-detail { padding: 4px 24px 24px 74px; }
+.work-detail .eyebrow { font-size: 11px; letter-spacing: 1px; }
+.work-description { font-size: 15px; line-height: 1.65; color: var(--muted); margin-bottom: 0; }
+.work-detail .skill-tags { margin-top: 18px; }
+
+
+.experience-map { margin: 0; min-width: 0; }
+.map-heading { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+.map-heading .eyebrow, .map-heading > span:last-child { color: var(--muted); font-size: 12px; letter-spacing: 1.5px; }
+.location-card { position: relative; width: 100%; aspect-ratio: 1; overflow: hidden; border: var(--border-model); border-radius: var(--model-radius); background: var(--bg); }
+.location-card::after { content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 2; box-shadow: var(--shadow-inset); border-radius: inherit; }
+.location-map, .live-map { position: absolute; inset: 0; width: 100%; height: 100%; }
+.location-map { color: var(--muted); }
+.live-map { opacity: 0; transition: opacity 450ms ease; }
+.map-ready .live-map { opacity: 1; }
+.map-ready .map-fallback { visibility: hidden; }
+.map-route { fill: none; stroke: var(--color-timeline); stroke-width: 1.5; stroke-dasharray: 5 5; }
+.map-region, .map-point text { fill: var(--muted); font: 12px Inter, sans-serif; }
+.map-region { font-size: 9px; letter-spacing: 1px; }
+.map-point { fill: var(--muted); }
+.map-point .map-halo { opacity: 0; }
+.map-point.is-active { fill: var(--accent); }
+.map-point.is-active .map-halo { opacity: .16; }
+.map-caption { margin-top: 15px; padding-top: 18px; display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+.map-caption strong { font-size: 16px; font-weight: 500; }
+.map-caption span { font-size: 12px; color: var(--muted); }
+.map-status { position: absolute; bottom: 38px; left: 15px; right: 15px; display: flex; align-items: center; gap: 12px; justify-content: space-between; pointer-events: none; z-index: 3; }
+#map-status-text { font-size: 12px; line-height: 1.5; background: var(--bg); color: var(--muted); padding: 4px 7px; border-radius: 4px; }
+#map-status-text:empty { display: none; }
+.map-load { pointer-events: auto; background: var(--color-surface); color: var(--ink); padding: 8px 12px; border: var(--border-strong); border-radius: var(--radius-control); }
+#experience-map .maplibregl-ctrl-top-right { display: none; }
+#experience-map .maplibregl-ctrl-bottom-right { opacity: .55; font: 9px Inter, sans-serif; }
+
+@media (max-width: 1200px) {
+  .work-layout { grid-template-columns: 1fr; gap: 30px; }
+  .experience-map { width: 100%; max-width: 560px; justify-self: center; }
+}
+@media (max-width: 640px) {
+  .work-choice { padding: 16px; }
+  .work-detail { padding: 4px 18px 22px; }
+  .map-caption { flex-wrap: wrap; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .work-detail { animation: none; transition: none; }
+}

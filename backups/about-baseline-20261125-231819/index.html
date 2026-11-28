@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#121417">
+    <meta name="description" content="Meet Ben — building impactful workflows and platforms across industries, from space and the edge to the cloud.">
+    <title>Ben — A little about me</title>
+    <link rel="preload" href="assets/fonts/Inter-Latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+    <script src="scripts/main.js" defer></script>
+    <script src="scripts/models.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#about">Skip to content</a>
+    <div class="header-shell">
+    <header class="site-header">
+      <a class="wordmark" href="#about" aria-label="Ben home">ben<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu <span aria-hidden="true">☰</span></button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#about" aria-current="page">About</a>
+        <a href="#work">Work</a>
+        <a href="#projects" data-dialog="projects">Projects</a>
+        <a href="#contact" data-dialog="contact">Contact</a>
+      </nav>
+      <a class="contact-button" href="#contact" data-dialog="contact">Let’s talk <span aria-hidden="true">↗</span></a>
+    </header>
+    </div>
+
+    <main>
+      <section class="about-section" id="about" aria-labelledby="intro-title">
+        <div class="about-copy">
+          <p class="eyebrow">A little about me</p>
+          <h1 id="intro-title">Hello!<br><span>I'm Ben.</span></h1>
+          <div class="tab-panels">
+            <div id="panel-introduction" role="tabpanel" aria-labelledby="tab-introduction" tabindex="0"><p>I love building code that changes what people can do. My purpose is to create workflows and platforms that make a meaningful difference — helping people solve hard problems and change the world for the better.</p></div>
+            <div id="panel-about" role="tabpanel" aria-labelledby="tab-about" tabindex="0" hidden><p>With a background in Computer Science and Mathematics at UNC Chapel Hill, I’m driven by what technology makes possible for people. I want to build platforms that turn ambitious ideas into practical tools, across commercial industries, government, and beyond.</p></div>
+            <div id="panel-passions" role="tabpanel" aria-labelledby="tab-passions" tabindex="0" hidden><p>I’m drawn to work that opens up new possibilities: workflows that help teams act, and platforms others can build upon. Whether in space, at the edge, or in the cloud, I want my code to help build a better world.</p></div>
+            <div id="panel-hobbies" role="tabpanel" aria-labelledby="tab-hobbies" tabindex="0" hidden><p>Away from the screen, I enjoy reading, friends, family, and Carolina Hurricanes hockey. I played for UNC Ice Hockey from 2022–2025, serving as Fundraising Chair in 2023–2024 and President of Operations in 2024–2025.</p></div>
+          </div>
+          <p class="tab-label" id="tab-label">Learn more about me here:</p>
+          <div class="tabs" role="tablist" aria-labelledby="tab-label">
+            <button id="tab-introduction" role="tab" aria-selected="true" aria-controls="panel-introduction" tabindex="0">Introduction</button>
+            <button id="tab-about" role="tab" aria-selected="false" aria-controls="panel-about" tabindex="-1">About</button>
+            <button id="tab-passions" role="tab" aria-selected="false" aria-controls="panel-passions" tabindex="-1">Passions</button>
+            <button id="tab-hobbies" role="tab" aria-selected="false" aria-controls="panel-hobbies" tabindex="-1">Hobbies</button>
+          </div>
+        </div>
+
+        <figure class="hockey-figure">
+          <div class="model-display">
+          <div class="figure-heading"><span id="figure-topic">01 / Introduction</span><span>The bigger picture</span></div>
+          <div class="helmet-stage" aria-busy="true">
+            <img class="model-fallback" src="assets/globe-wireframe.svg" alt="White wireframe illustration of a globe" width="700" height="680">
+            <canvas id="model-canvas" role="img" aria-label="A rotating particle globe"></canvas>
+            <span id="model-status" role="status">Preparing particles…</span>
+          </div>
+          </div>
+          <figcaption><span id="figure-caption">Build with purpose. Change what’s possible.</span><span class="figure-index">[ 01 — 04 ]</span></figcaption>
+        </figure>
+      </section>
+
+      <section class="experience" id="work" aria-labelledby="experience-title">
+        <div class="experience-intro"><p class="eyebrow">Beyond the game</p><h2 id="experience-title">A team-first mindset.</h2></div>
+        <article><p class="date">2022—2025</p><h3>UNC Ice Hockey</h3><p>Team member</p></article>
+        <article><p class="date">2023—2024</p><h3>Fundraising Chair</h3><p>UNC Ice Hockey</p></article>
+        <article><p class="date">2024—2025</p><h3>President of Operations</h3><p>UNC Ice Hockey</p></article>
+      </section>
+    </main>
+
+    <dialog id="info-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="Close dialog">×</button>
+      <p class="eyebrow">Ben’s portfolio</p>
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-description"></p>
+    </dialog>
+  </body>
+</html>
