@@ -2,7 +2,7 @@
 Portfolio.register("about", () => {
     const tabs = [...document.querySelectorAll('.about-copy [role="tab"]')];
     const topics = ['01 / Introduction', '02 / About', '03 / Passions', '04 / Hobbies'];
-    const captions = ['I like seeing how things fit together.', 'Where I got started.', 'Things that keep me curious.', 'Life beyond the screen.'];
+    const captions = ['I like seeing how systems mesh together.', 'Where I got started.', 'Things that keep me curious.', 'Life beyond the screen.'];
     const editions = ['The bigger picture', 'The Carolina chapter', 'The creative process', 'The off-ice edit'];
     // Keep the selected tab, its text panel, and the model caption in sync.
     function selectTab(tab) {
